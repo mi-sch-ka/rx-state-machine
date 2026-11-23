@@ -43,11 +43,6 @@ final RxStateMachine<State, Event, Function> _stateMachine =
         }
       }));
 
-RxStateMachine<State, Event, Function> _givenStateIs(State state) =>
-    _stateMachine.as((g) {
-      g.initialState(state);
-    });
-
 abstract class State {}
 
 class Open extends State {}

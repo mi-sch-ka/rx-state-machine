@@ -1,3 +1,10 @@
+## [2.0.0] 23.11.2026
+
+* **BREAKING:** require Dart SDK `^3.0.0` and Flutter `>=3.10.0`
+* update `rxdart` to `^0.28.0` and `test` to `^1.25.0`
+* replace discontinued `pedantic` with `lints` in the example project
+* add new banner as `.github/thumbnail.webp` and expose it as pub.dev screenshot
+
 ## [1.0.2] 10.07.2022
 
 * improve documentation

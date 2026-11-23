@@ -1,4 +1,4 @@
-<img src="https://github.com/mi-sch-ka/rx-state-machine/blob/main/.github/thumbnail.png?raw=true"/>
+<img src="https://github.com/mi-sch-ka/rx-state-machine/blob/main/.github/thumbnail.webp?raw=true" alt="rx-state-machine banner"/>
     
 [![Pub](https://img.shields.io/pub/v/rx_state_machine.svg)](https://pub.dartlang.org/packages/rx_state_machine)
 
