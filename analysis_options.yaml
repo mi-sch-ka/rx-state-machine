@@ -1,0 +1,9 @@
+analyzer:
+  exclude:
+    - build/**
+linter:
+  rules:
+    - public_member_api_docs
+
+formatter:
+  page_width: 120
