@@ -7,7 +7,7 @@ repository: https://github.com/mi-sch-ka/rx-state-machine
 issue_tracker: https://github.com/mi-sch-ka/rx-state-machine/issues
 screenshots:
   - description: rx-state-machine banner
-    path: .github/thumbnail.webp
+    path: doc/banner.webp
 
 environment:
   sdk: ^3.0.0

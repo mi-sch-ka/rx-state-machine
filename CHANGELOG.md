@@ -3,7 +3,7 @@
 * **BREAKING:** require Dart SDK `^3.0.0` and Flutter `>=3.10.0`
 * update `rxdart` to `^0.28.0` and `test` to `^1.25.0`
 * replace discontinued `pedantic` with `lints` in the example project
-* add new banner as `.github/thumbnail.webp` and expose it as pub.dev screenshot
+* add new banner as `doc/banner.webp` and expose it as pub.dev screenshot
 * add dartdoc comments for the whole public API
 * `GraphBuilder.build()` throws a `StateError` instead of a null check error when no initial state is set
 
