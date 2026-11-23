@@ -79,3 +79,6 @@ build/
 
 # test coverage
 coverage/
+
+# local helpers (not versioned)
+.local/
