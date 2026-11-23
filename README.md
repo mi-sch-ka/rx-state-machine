@@ -1,6 +1,8 @@
 <img src="https://github.com/mi-sch-ka/rx-state-machine/blob/main/.github/thumbnail.webp?raw=true" alt="rx-state-machine banner"/>
     
-[![Pub](https://img.shields.io/pub/v/rx_state_machine.svg)](https://pub.dartlang.org/packages/rx_state_machine)
+[![Pub](https://img.shields.io/pub/v/rx_state_machine.svg)](https://pub.dev/packages/rx_state_machine)
+[![CI](https://github.com/mi-sch-ka/rx-state-machine/actions/workflows/ci.yml/badge.svg)](https://github.com/mi-sch-ka/rx-state-machine/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/gh/mi-sch-ka/rx-state-machine/branch/main/graph/badge.svg)](https://codecov.io/gh/mi-sch-ka/rx-state-machine)
 
 A library for finite state machine realization in Dart. Inspired by [Tinder StateMachine library](https://github.com/Tinder/StateMachine).
 
