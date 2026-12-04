@@ -1,3 +1,8 @@
+## [2.0.1] 04.12.2026
+
+* use a square logo as pub.dev thumbnail
+* exclude the README banner from the published package
+
 ## [2.0.0] 23.11.2026
 
 * **BREAKING:** require Dart SDK `^3.0.0` and Flutter `>=3.10.0`
